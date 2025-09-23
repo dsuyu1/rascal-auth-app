@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+gradio
+langchain
+langchain-community
+transformers
+torch
+accelerate
+python-jose[cryptography]
+requests
+bitsandbytes
